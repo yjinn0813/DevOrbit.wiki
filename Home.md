@@ -13,7 +13,7 @@ Data Flow
 
 <br>
 
-## Troubleshooting
+## [Troubleshooting](https://github.com/yjinn0813/DevOrbit/wiki/Troubleshooting-Note)
 1. GitHub GraphQL API Token Security
 2. API Server Refactoring & Response Structure Mismatch
 
