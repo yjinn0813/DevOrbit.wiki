@@ -10,8 +10,8 @@ DevOrbit은 GitHub GraphQL API에서 사용자 데이터를 조회하고, 필요
 <br>
 
 ## Features
-1. Contribution Statistics
-2. Repository Activity Record
+1. [Contribution Statistics](https://github.com/yjinn0813/DevOrbit/wiki/Contribution-Statistics)
+2. [Repository Activity Record](https://github.com/yjinn0813/DevOrbit/wiki/Repository-Activity-Record)
 3. [Tier Level & Score Calculation](https://github.com/yjinn0813/DevOrbit/wiki/Tier-Badge-Levels-and-Score-Calculation)
 
 <br>
