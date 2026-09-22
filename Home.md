@@ -9,7 +9,7 @@ Data Flow
 ## Features
 1. Contribution Statistics
 2. Repository Activity Record
-3. Tier Level & Score Calculation
+3. [Tier Level & Score Calculation](https://github.com/yjinn0813/DevOrbit/wiki/Tier-Badge-Levels-and-Score-Calculation)
 
 <br>
 
