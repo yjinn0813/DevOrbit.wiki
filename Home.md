@@ -2,7 +2,10 @@ DevOrbit의 데이터 흐름과 주요 기능 구현 방식, 그리고 개발 �
 <br>
 <br>
 ## Architecture
-Data Flow
+DevOrbit은 GitHub GraphQL API에서 사용자 데이터를 조회하고, 필요한 데이터를 가공하여 React Dashboard에서 활용합니다.
+<br>
+
+![dataflow](https://github.com/yjinn0813/DevOrbit/blob/develop/public/images/diagram.png)
 
 <br>
 
