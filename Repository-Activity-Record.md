@@ -6,6 +6,18 @@
 
 #
 
+### Repositories
+- 전체 기간의 사용자 소유 Public Repository를 대상으로 집계
+- Repository 수, Star 수, Fork 수, Contribution을 통해 활동한 Repository 수를 표시
+
+<br>
+
+### Top Languages
+- 전체 기간의 사용자 소유 Public Non-Fork Repository를 대상으로 집계
+- Repository별 언어 사용량을 합산하여 전체 언어 사용량 대비 비율을 계산하고 상위 언어를 표시
+
+<br>
+
 ### Active Repository
 
 최근 1년간 활동량이 가장 많은 Repository 상위 5개를 표시합니다.
