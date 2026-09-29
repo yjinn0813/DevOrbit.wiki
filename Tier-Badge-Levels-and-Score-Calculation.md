@@ -1,4 +1,4 @@
-DevOrbit의 Tier Badge는 GitHub 활동 데이터를 기반으로 산정한 Activity Score에 따라 총 9개의 등급으로 구분된다.
+DevOrbit의 Tier Badge는 최근 1년간의 GitHub 활동 데이터를 기반으로 산정한 Activity Score에 따라 총 9개의 등급으로 구분된다.
 <br>
 자세한 내용은 아래와 같다.
 
