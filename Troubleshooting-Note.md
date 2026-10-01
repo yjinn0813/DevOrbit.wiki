@@ -58,7 +58,7 @@ GitHub GraphQL API는 HTTP 상태 코드 외에도, GraphQL 응답의 `errors` �
 <br>분석한 응답 구조를 기반으로 GitHub API 오류를 다음과 같이 분류했다.
 <br>오류 유형에 따라 재시도 가능 여부도 구분하여 필요한 경우에만 Retry 동작을 제공하도록 구성했다.
     * `404` — 존재하지 않는 GitHub 사용자
-    * `403` — Rate Limit 초과
+    * `403` — Secondary Rate Limit 등 Rate Limit 관련 오류
     * `422` — 지원하지 않는 Organization 계정
     * `500` — 서버 또는 예상하지 못한 오류
 
