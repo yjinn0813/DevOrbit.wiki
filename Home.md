@@ -19,6 +19,7 @@ DevOrbit은 GitHub GraphQL API에서 사용자 데이터를 조회하고, 필요
 ## [Troubleshooting](https://github.com/yjinn0813/DevOrbit/wiki/Troubleshooting-Note)
 1. GitHub GraphQL API Token Security
 2. API Server Refactoring & Response Structure Mismatch
+3. GitHub GraphQL API Error Handling
 
 <br>
 <br>
