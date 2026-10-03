@@ -79,36 +79,7 @@ GitHub GraphQL API는 HTTP 상태 코드 외에도, GraphQL 응답의 `errors` �
     * 존재하지 않는 사용자 → Not Found 페이지
 
 ### Error Handling Flow
-```
-GitHub GraphQL API
-              │
-              ▼
-         HTTP Response
-              │
-   ┌──────────┴─────────────┐
-   │                        │
-  200                     !200
-   │                        │
-   ▼                        ▼
-GraphQL errors?         HTTP Status
-   │                        │     
-   │              ┌─────────┼──────────┐
-   │             403       404        500
-   │              │         │          │
-   │              │         │          └─ Unexpected Error
-   │              │         └─── Not Found
-   │              └─ Rate Limit
-   ▼
-GraphQL errors
-   │
-   ├─ Rate Limit → 403
-   │ 
-   ├─ User NOT_FOUND
-   │    ├─ Organization exists → 422
-   │    └─ Organization absent → 404
-   │ 
-   └─ Other errors → 500
-```
+![Errorflow](https://raw.githubusercontent.com/yjinn0813/DevOrbit/develop/public/images/Error_Handling_Flow.png)
 
 ### 결과:
 GitHub GraphQL API의 다양한 오류 상황을 서버에서 명확하게 분류하고, 오류 유형에 맞는 HTTP 응답과 UI를 제공할 수 있도록 개선했다.
