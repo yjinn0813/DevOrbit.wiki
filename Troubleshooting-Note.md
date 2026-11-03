@@ -7,13 +7,14 @@ GitHub GraphQL API를 프론트엔드에서 직접 호출하면 Personal Access 
 프론트엔드의 환경변수는 빌드 과정에서 클라이언트 코드에 포함될 수 있기 때문에, GitHub API 인증에 사용하는 Token을 `VITE_` 환경변수 등으로 관리하면 브라우저에서 노출될 수 있다.
 
 ### 해결 과정:
-1. 프론트엔드에서 GitHub GraphQL API를 직접 호출하는 대신 별도의 서버를 거치는 구조로 변경하기로 결정했다.
-2. 로컬 개발 환경에 Express 서버를 구성하고, GitHub Token은 서버의 환경변수에서만 관리하도록 했다.
-3. 프론트엔드는 `/api/github`로 요청하고, Express 서버가 Token을 사용해 GitHub GraphQL API를 호출하도록 구성했다.
-4. Vite Proxy를 사용해 개발 환경에서 `/api` 요청을 Express 서버로 전달하도록 구성했다.
+1. 프론트엔드에서 GitHub GraphQL API를 직접 호출하는 대신 별도의 서버를 거치는 구조로 변경하기 위해, 로컬 개발 환경에 Express 서버를 구성하고 GitHub Token은 서버의 환경변수에서만 관리하도록 했다.
+2. 프론트엔드는 `/api/github`로 요청하고, Express 서버가 환경변수에 등록된 Token을 사용해 GitHub GraphQL API를 호출하도록 구성했다.
+3. Vite Proxy를 사용해 개발 환경에서 /api 요청을 로컬 Express 서버로 전달하도록 구성했다.
+4. Vercel 배포 환경에서도 기존 API 처리 로직을 재사용할 수 있도록 Express 앱 설정을 `/server/app.ts`로 분리하고, 로컬 서버 실행을 위한 `/server/index.ts`와 Vercel Functions 진입점인 `/api/github.ts`를 각각 구성했다.
+5. Vercel 프로젝트 환경변수에 `GITHUB_TOKEN`을 등록하여, 배포 환경에서도 서버 측에서 Token을 사용할 수 있도록 설정했다.
 
 ### 결과:
-GitHub Token을 브라우저에 노출하지 않고 GitHub API를 호출할 수 있는 서버 중계 구조를 구축했다. 또한 추후 Vercel 배포 시에도 Token을 서버 측 환경변수로 관리할 수 있는 기반을 마련했다.
+로컬 개발 환경에서는 Express 서버를, 배포 환경에서는 Vercel Functions를 통해 GitHub API를 호출하는 구조를 구축했다. 로컬과 배포 환경 모두에서 GitHub Token을 서버 측 환경변수로 관리하여 브라우저에 Token이 노출되지 않도록 했으며, 공통 API 처리 로직을 재사용할 수 있도록 서버 구조를 개선했다.
 
 #
 
